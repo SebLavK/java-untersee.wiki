@@ -5,5 +5,5 @@ The right side panel of your display contains the Data screen. Here you can see 
 **Note:** as of version 0.1 the weapons section is not yet implemented, and the navigation and target sections have missing elements
 
 ## Glossary
-|**HDG**|asd
-|**HDG**|asd
+|**HDG**|asd|
+|**HDG**|asd|
