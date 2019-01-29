@@ -1,4 +1,4 @@
-# Welcome to the Java Unterzee wiki!
+# Welcome to the Java Unterzee Wiki!
 Java Unterzee is a student project on software development, currently based on Swing.
 
 ## The Game
