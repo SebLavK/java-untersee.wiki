@@ -4,7 +4,7 @@ Java Unterzee is a student project on software development, currently based on S
 ## The Game
 Unterzee is, at it's core, a submarine strategy game heavily inspired by titles such as 688 Attack Sub for the Sega Genesis; and Dangerous Waters and Cold Waters for the PC.
 
-![](https://user-images.githubusercontent.com/44443629/51946868-3bf6dc00-2423-11e9-9b29-132087daeb1e.png)
+![unterzee-game](https://user-images.githubusercontent.com/44443629/51947299-a8260f80-2424-11e9-8ae1-a0d14aa12641.png)
 
 As of version 0.1 there's not much to do, however. You can maneuvre your boat around an infinite sea. There are some other ships spawned near you, including a stationary battleship and two ships that start at a random position. You may sink these ships with your torpedoes.
 
