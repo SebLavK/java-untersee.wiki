@@ -10,6 +10,6 @@ As you zoom out, the map transitions from a "real" view to a "strategy" view sea
 
 ## Controls
 
-**Zoom in and out** with the scroll wheel.  
-**Switch between free roam and following your sub** with left mouse click.  
-**Pan the view around** with right mouse click.
+* **Zoom in and out** with the scroll wheel.
+* **Switch between free roam and following your sub** with left mouse click.
+* **Pan the view around** with right mouse click.
