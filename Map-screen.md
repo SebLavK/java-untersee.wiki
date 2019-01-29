@@ -1,4 +1,4 @@
-The left panel in your display is the Map screen. It is your view of the world with the information you have. This means that it only shows the contacts you have acquired through sonar or the periscope.
+The left side panel in your display is the Map screen. It is your view of the world with the information you have. This means that it only shows the contacts you have acquired through sonar or the periscope.
 
 **Note:** As of version 0.1 every ship in the map is correctly picked up sonar. Periscope view and sonar detection mechanics have not yet been implemented.
 
