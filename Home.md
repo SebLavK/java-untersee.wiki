@@ -10,6 +10,8 @@ As of version 0.1 there's not much to do, however. You can maneuvre your boat ar
 
 ## How to play
 ### The Display
+![unterzee-display](https://user-images.githubusercontent.com/44443629/51947330-be33d000-2424-11e9-9df3-4a9f987719b8.png)
+
 The Display is divided in three screens:
 1. The Map screen.
 1. The Data screen.
