@@ -6,7 +6,7 @@ The left panel in your display is the Map screen. It is your view of the world w
 
 As you zoom out, the map transitions from a "real" view to a "strategy" view seamlessly. Contacts appear with a box around them and the designation your sonar room has given them to their right.
 
-Each grid in the strategy map represents 1 kiloyard.
+Each grid square in the strategy map represents 1 kiloyard.
 
 ## Controls
 
