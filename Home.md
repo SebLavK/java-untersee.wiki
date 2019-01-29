@@ -9,11 +9,15 @@ As of version 0.1 there's not much to do, however. You can maneuvre your boat ar
 ## How to play
 ### The Display
 The Display is divided in three screens:
-1. The Map screen
-1. The Data screen
-1. The Log and Command screen
+1. The Map screen.
+1. The Data screen.
+1. The Log and Command screen.
 
-See the following pages to learn how to use them:
-* Controlling the boat: **issuing orders**
-* Moving and zooming the Map screen
-* Reading information from the Data screen
+See the following pages to learn how to play the game in more detail:
+* Issuing orders. Controlling the boat.
+* Map screen. Moving and zooming your view.
+* Data screen. Reading the information at your disposal.
+* The game world. Understanding magnitudes.
+* Ship dynamics.
+* Sonar. (planned feature)
+* Weapon control. (planned feature)
