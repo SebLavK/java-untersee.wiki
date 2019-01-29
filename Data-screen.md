@@ -7,5 +7,9 @@ The right side panel of your display contains the Data screen. Here you can see 
 ## Glossary
 |Abbreviation|Meaning|
 |:---:|---|
-|**HDG**|asd|
-|**HDG**|asd|
+|**HDG**|A heading, expressed in degrees relative to North|
+|**SPD**|Speed, expressed in knots|
+|**DEP**|Depth, exressed int feet|
+|**BRG**|A bearing, the direction of a target relative to North|
+|**RNG**|Range, expressed in kiloyards or yards|
+|**SOL**|The solution of a target|
