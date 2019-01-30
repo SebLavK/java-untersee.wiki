@@ -21,6 +21,7 @@ These are the commands available to you as of version 0.1.
 
 ### Ahead, back and all stop
 There are some predetermined speed settings your crew will understand.
+
 |Command|Use|
 |---|---|
 |ahead flank|Sets the speed to **35 knots**. This is your maximum speed|
