@@ -15,9 +15,9 @@ These are the commands available to you as of version 0.1.
 ### Basic navigation commands
 Command|Use
 ---|---
-**speed** X|Sets your desired speed to X
-**heading** X|Sets your desired heading to X
-**depth** X|Sets your desired depth to X
+**speed** X|Sets your desired speed to X knots.
+**heading** X|Sets your desired heading to X degrees.
+**depth** X|Sets your desired depth to X feet.
 
 ### Ahead, back and all stop
 There are some predetermined speed settings your crew will understand.
@@ -38,3 +38,16 @@ Command|Use
 ### Depth related commands
 Command|Use
 ---|---
+**depth** X|Sets your desired depth to X feet.
+**surface boat**|Makes submarine reach the surface.
+**periscope depth**|Sets the depth to be able to use the periscope (63ft).
+**emergency dive**|Dives as quickly as possible.
+**emergency blow**|Blows ballast, try to reach the surface as quickly as possible.
+
+**Note:** as of version 0.1 ballast mechanics are not yet implemented
+
+### Targeting and weapons commands
+Command|Use
+---|---
+**target** X|Sets your target as X, as designated by Sonar and displayed on the map.
+**launch tube** X|Launches the torpedo loaded in tube X.
