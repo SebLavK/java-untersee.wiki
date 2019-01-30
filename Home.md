@@ -1,5 +1,5 @@
 # Welcome to the Java Unterzee Wiki!
-Java Unterzee is a student project on software development, currently based on Swing.
+Java Unterzee is a student project on software development, currently based on Swing. Both the Wiki and the game are stil a work in progress.
 
 ## The Game
 Unterzee is, at it's core, a submarine strategy game heavily inspired by titles such as 688 Attack Sub for the Sega Genesis; and Dangerous Waters and Cold Waters for the PC.
@@ -18,10 +18,9 @@ The Display is divided in three screens:
 1. The Log and Command screen.
 
 See the following pages to learn how to play the game in more detail:
-* Issuing orders. Controlling the boat.
-* Map screen. Moving and zooming your view.
-* Data screen. Reading the information at your disposal.
-* The game world. Understanding magnitudes.
-* Ship dynamics.
+* [Issuing orders](https://github.com/SebLavK/java-unterzee/wiki/Issuing-orders). Controlling the boat.
+* [Map screen](https://github.com/SebLavK/java-unterzee/wiki/Map-screen). Moving and zooming your view.
+* [Data screen](https://github.com/SebLavK/java-unterzee/wiki/Data-screen). Reading the information at your disposal.
+* [Ship dynamics](https://github.com/SebLavK/java-unterzee/wiki/Ship-dynamics).
 * Sonar. (planned feature)
 * Weapon control. (planned feature)
