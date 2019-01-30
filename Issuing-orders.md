@@ -13,24 +13,28 @@ See the full list of available commands below.
 ## Command list
 These are the commands available to you as of version 0.1.
 ### Basic navigation commands
-|Command|Use|
-|---|---|
-|speed X|Sets your desired speed to X|
-|heading X|Sets your desired heading to X|
-|depth X|Sets your desired depth to X|
+Command|Use
+---|---
+**speed** X|Sets your desired speed to X
+**heading** X|Sets your desired heading to X
+**depth** X|Sets your desired depth to X
 
 ### Ahead, back and all stop
 There are some predetermined speed settings your crew will understand.
 
-|Command|Use|
-|---|---|
-|ahead flank|Sets the speed to **35 knots**. This is your maximum speed|
-|ahead full|Sets the speed to **20 knots**.|
-|ahead standard|Sets the speed to **15 knots**.|
-|ahed 2/3|Sets the speed to **10 knots**.|
-|ahead 1/3|Sets the speed to **5 knots**.|
-|all stop|Sets the speed to **0 knots**.|
-|back 1/3|Sets the speed to **4 knots reverse**.|
-|back 2/3|Sets the speed to **8 knots reverse**.|
-|back full|Sets the speed to **12 knots reverse**.|
-|back emergency|Sets the speed to **16 knots reverse**.|
+Command|Use
+---|---
+**ahead flank**|Sets the speed to **35 knots**. This is your maximum speed
+**ahead full**|Sets the speed to **20 knots**.
+**ahead standard**|Sets the speed to **15 knots**.
+**ahed 2/3**|Sets the speed to **10 knots**.
+**ahead 1/3**|Sets the speed to **5 knots**.
+**all stop**|Sets the speed to **0 knots**.
+**back 1/3**|Sets the speed to **4 knots reverse**.
+**back 2/3**|Sets the speed to **8 knots reverse**.
+**back full**|Sets the speed to **12 knots reverse**.
+**back emergency**|Sets the speed to **16 knots reverse**.
+
+### Depth related commands
+Command|Use
+---|---
