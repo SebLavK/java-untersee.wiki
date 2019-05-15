@@ -2,7 +2,7 @@ The left side panel in your display is the Map screen. It is your view of the wo
 
 **Note:** As of version 0.1 every ship in the map is correctly picked up sonar. Periscope view and sonar detection mechanics have not yet been implemented.
 
-![unterzee-map](https://user-images.githubusercontent.com/44443629/51948114-9bef8180-2427-11e9-9c39-ef24ac66d397.gif)
+![untersee-map](https://user-images.githubusercontent.com/44443629/51948114-9bef8180-2427-11e9-9c39-ef24ac66d397.gif)
 
 As you zoom out, the map transitions from a "real" view to a "strategy" view seamlessly. Contacts appear with a box around them and the designation your sonar room has given them to their right.
 
